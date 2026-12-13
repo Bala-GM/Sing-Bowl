@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Singing Bowl Sounds Online: Chakra Notes, Solfeggio Tones and 432 Hz</title>
+<meta name="description" content="Free online singing bowl sounds. Play chakra notes, solfeggio frequencies and 432 Hz tones, strike or rim the bowl, and set a repeat timer for meditation.">
+<meta property="og:title" content="Singing Bowl Sounds Online">
+<meta property="og:description" content="Play singing bowl notes in your browser and set a repeat timer for meditation.">
+<meta property="og:type" content="website">
+<!-- ADSENSE: after approval, paste your AdSense script tag here -->
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3ece1;--fg:#2b2118;--mute:#6f6254;--card:#fffaf1;--line:#d9c9b2;--acc:#a8561c;--accfg:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#10181a;--fg:#f1e7d6;--mute:#9db0ae;--card:#172426;--line:#2b4144;--acc:#e0a050;--accfg:#1a1208}}
+:root[data-theme="dark"]{--bg:#10181a;--fg:#f1e7d6;--mute:#9db0ae;--card:#172426;--line:#2b4144;--acc:#e0a050;--accfg:#1a1208}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+h1{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:clamp(28px,5vw,44px);margin:0 0 6px}
+p.sub{margin:0 0 22px;color:var(--mute);max-width:60ch}
+.ctl{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:26px}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--fg);padding:8px 18px;font:inherit;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--acc);color:var(--accfg)}
+label{display:flex;align-items:center;gap:10px;color:var(--mute)}
+input[type=range]{accent-color:var(--acc);width:160px}
+.stop{margin-left:auto;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:999px;padding:8px 18px;font:inherit;cursor:pointer}
+h2{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:22px;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.b{position:relative;overflow:hidden;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:14px;padding:14px;font:inherit;cursor:pointer;min-height:84px}
+.b:hover{border-color:var(--acc)}
+.b[aria-pressed="true"]{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+.b strong{display:block;font-size:20px}
+.b span{font-size:13px;opacity:.8}
+.b i{position:absolute;right:14px;top:50%;width:10px;height:10px;margin:-5px;border-radius:50%;border:2px solid var(--acc);opacity:0;pointer-events:none}
+.b.ring i{animation:ring 2.4s ease-out}
+@keyframes ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(9)}}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tm{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:8px}
+.tm h2{margin:0 0 12px}
+.tm .row{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.tm select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:7px 10px}
+.tm .go{border:0;background:var(--acc);color:var(--accfg);border-radius:999px;padding:10px 26px;font:inherit;font-weight:600;cursor:pointer}
+.tm .go[aria-pressed="true"]{background:transparent;color:var(--fg);border:1px solid var(--acc)}
+#tStatus{margin:12px 0 0;color:var(--mute);font-size:15px;min-height:1.5em}
+.note{margin-top:30px;color:var(--mute);font-size:14px;max-width:70ch}
+@media (prefers-reduced-motion:reduce){.b.ring i{animation:none}}
+.ad{margin:0 0 22px;min-height:90px;display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);border-radius:12px;color:var(--mute);font-size:13px;text-align:center}
+.ad.mid{margin:26px 0}
+.info{margin-top:36px;max-width:72ch}.info h2{margin-top:28px}.info p,.page p,.page li{color:var(--mute)}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--mute)}
+footer a,.page a{color:var(--acc)}h1 a{text-decoration:none;color:inherit}
+.page{max-width:72ch}.page h1{margin-bottom:14px}.page h2{margin-top:24px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div id="home">
+ <h1><a href="#">Singing Bowl Sounds</a></h1>
+ <p class="sub">Click a note to hear it. Use headphones or good speakers; low notes are hard to hear on small laptop speakers.</p>
+<div class="ad" aria-label="Advertisement"><!-- ADSENSE: paste ad unit 1 code here --><span>Advertisement space</span></div>
+ <div class="ctl">
+  <div class="seg" role="group" aria-label="Mode">
+   <button id="mStrike" aria-pressed="true">Strike bowl</button>
+   <button id="mHold" aria-pressed="false">Rimming tone</button>
+  </div>
+  <label>Volume <input id="vol" type="range" min="0" max="100" value="55" aria-label="Volume"></label>
+  <button class="stop" id="stop">Stop all</button>
+ </div>
+ <section class="tm" aria-label="Repeat timer">
+  <h2>Repeat timer</h2>
+  <div class="row">
+   <label>Sound <select id="tSound"></select></label>
+   <label>Play every <select id="tGap">
+    <option value="5">5 sec</option><option value="10" selected>10 sec</option><option value="15">15 sec</option><option value="20">20 sec</option><option value="30">30 sec</option><option value="45">45 sec</option><option value="60">1 min</option><option value="120">2 min</option><option value="300">5 min</option></select></label>
+   <label>Stop after <select id="tDur">
+    <option value="0">No limit</option><option value="1">1 min</option><option value="5">5 min</option><option value="10" selected>10 min</option><option value="15">15 min</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option></select></label>
+   <button class="go" id="tGo" aria-pressed="false">Start timer</button>
+  </div>
+  <p id="tStatus">Pick a sound and a gap, then press Start timer.</p>
+ </section>
+<div class="ad mid" aria-label="Advertisement"><!-- ADSENSE: paste ad unit 2 code here --><span>Advertisement space</span></div>
+ <div id="groups"></div>
+ <p class="note">Strike mode rings like a real bowl, with overtones that fade slowly. Rimming mode plays a soft continuous tone until you click it again. These frequencies are used for relaxation and meditation; they are not a medical treatment.</p>
+<div class="ad" aria-label="Advertisement"><!-- ADSENSE: paste ad unit 3 code here --><span>Advertisement space</span></div>
+<section class="info" aria-label="About singing bowl sounds">
+<h2>What is a singing bowl?</h2>
+<p>A singing bowl is a bowl that makes a long, ringing tone when you strike it with a mallet or rub its rim. People use the sound for relaxation, meditation, yoga and winding down before sleep. This page lets you play bowl-style notes in your browser, with no download or sign-up.</p>
+<h2>Strike or rimming tone</h2>
+<p>Strike plays a single hit that rings and slowly fades. Rimming tone is a soft continuous sound that swells gradually and keeps singing until you click the note again.</p>
+<h2>Chakra notes, solfeggio tones and 432 Hz</h2>
+<p>Many sound practitioners pair the seven chakras with the notes C, D, E, F, G, A and B. Solfeggio tones such as 396, 528 and 639 Hz are another popular set, and some people prefer 432 Hz tuning over the standard 440 Hz. These associations come from tradition and personal practice. They are not proven medical treatments, but many people simply find the sounds calming.</p>
+<h2>How to use the repeat timer</h2>
+<p>Choose a sound, choose how often it should play (for example every 10 seconds), choose how long the session should last, and press Start timer. It is handy for meditation, breathing practice and sleep sessions. Leave this tab open while it runs.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Is it free?</strong> Yes. The site is supported by advertising.</p>
+<p><strong>Why can’t I hear the low notes?</strong> Small laptop speakers cannot reproduce very low frequencies well. Use headphones or an external speaker.</p>
+</section>
+</div>
+<div class="page" id="about-us" hidden>
+<h1>About</h1>
+<p>Singing Bowl Sounds is a free tool for playing singing bowl style tones in your browser. All sounds are generated live on your device, so nothing is downloaded and no recordings are used.</p>
+<p>It is meant for relaxation and meditation. It is not a medical device and does not diagnose or treat any condition.</p>
+<p><a href="#">Back to the app</a></p>
+</div>
+<div class="page" id="contact" hidden>
+<h1>Contact</h1>
+<p>Questions, feedback or ideas for new sounds? Email <a href="mailto:your-email@example.com">your-email@example.com</a>.</p>
+<p><a href="#">Back to the app</a></p>
+</div>
+<div class="page" id="privacy-policy" hidden>
+<h1>Privacy Policy</h1>
+<p>Last updated: December 2026</p>
+<h2>What this site does</h2>
+<p>The sounds on this site are generated in your browser. We do not ask you to create an account and we do not collect your name, email address or other personal details through the app.</p>
+<h2>Advertising</h2>
+<p>This site shows ads provided by Google AdSense and possibly other advertising partners. These partners may use cookies or similar technologies to show ads based on your visits to this and other websites. You can manage personalised advertising in Google’s Ads Settings (adssettings.google.com) and learn more at policies.google.com/technologies/ads.</p>
+<h2>Analytics and cookies</h2>
+<p>We may use basic analytics to count visits and see which pages are popular. Your browser settings let you block or delete cookies, although parts of the site or the ads may then behave differently.</p>
+<h2>Children</h2>
+<p>This site is not directed at children under 13 and we do not knowingly collect their personal information.</p>
+<h2>Changes and contact</h2>
+<p>We may update this policy and will change the date above when we do. For questions, email your-email@example.com.</p>
+<p><a href="#">Back to the app</a></p>
+</div>
+<footer><a href="#about-us">About</a><a href="#contact">Contact</a><a href="#privacy-policy">Privacy Policy</a><span>For relaxation only, not medical advice.</span></footer>
+</main>
+<script>
+(function(){
+var sets=[
+ ['Chakra notes',[['Root','C',261.63],['Sacral','D',293.66],['Solar plexus','E',329.63],['Heart','F',349.23],['Throat','G',392],['Third eye','A',440],['Crown','B',493.88]]],
+ ['Solfeggio tones',[['Liberation',' ',396],['Change',' ',417],['Repair',' ',528],['Connection',' ',639],['Expression',' ',741],['Intuition',' ',852],['Oneness',' ',963]]],
+ ['Other favourites',[['Om tone',' ',136.1],['Calm tuning','A',432],['Deep bowl','low',110],['Earth hum','low',174]]]
+];
+var ctx=null,master=null,holds={};
+function init(){
+ if(ctx)return;
+ var AC=window.AudioContext||window.webkitAudioContext;ctx=new AC();
+ master=ctx.createGain();master.gain.value=vol();
+ var comp=ctx.createDynamicsCompressor();master.connect(comp);comp.connect(ctx.destination);
+}
+function vol(){var v=document.getElementById('vol').value/100;return v*v*0.9}
+function strike(f){
+ init();ctx.resume();var t=ctx.currentTime;
+ var partials=[[1,1,9],[1.004,.7,9],[2.71,.35,6],[5.15,.15,3.5],[8.4,.06,2]];
+ partials.forEach(function(p){
+  var o=ctx.createOscillator(),g=ctx.createGain();
+  o.type='sine';o.frequency.value=f*p[0];
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(p[1]*.4,t+.012);
+  g.gain.exponentialRampToValueAtTime(.0001,t+p[2]);
+  o.connect(g);g.connect(master);o.start(t);o.stop(t+p[2]+.1);
+ });
+}
+function hold(f,btn){
+ init();ctx.resume();var t=ctx.currentTime;
+ if(holds[f]){stopHold(f);return}
+ var o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain(),lfo=ctx.createOscillator(),lg=ctx.createGain();
+ o.frequency.value=f;o2.frequency.value=f*2.005;o2.type='sine';
+ var g2=ctx.createGain();g2.gain.value=.18;
+ lfo.frequency.value=.18;lg.gain.value=.12;lfo.connect(lg);lg.connect(g.gain);
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.35,t+2.5);
+ o.connect(g);o2.connect(g2);g2.connect(g);g.connect(master);
+ o.start();o2.start();lfo.start();
+ holds[f]={nodes:[o,o2,lfo],g:g,btn:btn};btn.setAttribute('aria-pressed','true');
+}
+function stopHold(f){
+ var h=holds[f];if(!h)return;var t=ctx.currentTime;
+ h.g.gain.cancelScheduledValues(t);h.g.gain.setValueAtTime(h.g.gain.value,t);h.g.gain.linearRampToValueAtTime(0,t+1.5);
+ h.nodes.forEach(function(n){n.stop(t+1.6)});h.btn.setAttribute('aria-pressed','false');delete holds[f];
+}
+function stopAll(){
+ Object.keys(holds).forEach(stopHold);
+ if(ctx){var old=master;master=ctx.createGain();master.gain.value=vol();
+  var c=ctx.createDynamicsCompressor();master.connect(c);c.connect(ctx.destination);
+  old.gain.setTargetAtTime(0,ctx.currentTime,.15);setTimeout(function(){try{old.disconnect()}catch(e){}},1500);}
+}
+var mode='strike',root=document.getElementById('groups');
+sets.forEach(function(s){
+ var h=document.createElement('h2');h.textContent=s[0];root.appendChild(h);
+ var d=document.createElement('div');d.className='grid';
+ s[1].forEach(function(n){
+  var op=document.createElement('option');op.value=n[2];op.textContent=n[2]+' Hz'+(n[0]?' ('+n[0]+')':'');document.getElementById('tSound').appendChild(op);
+  var b=document.createElement('button');b.className='b';b.setAttribute('aria-pressed','false');
+  var label=(n[1].trim()&&n[1]!=='low')?n[1]+' · ':'';
+  b.innerHTML='<strong>'+n[2]+' Hz</strong><span>'+label+n[0]+'</span><i></i>';
+  b.addEventListener('click',function(){
+   document.getElementById('tSound').value=n[2];
+   if(mode==='strike'){strike(n[2]);b.classList.remove('ring');void b.offsetWidth;b.classList.add('ring');}
+   else hold(n[2],b);
+  });
+  d.appendChild(b);
+ });
+ root.appendChild(d);
+});
+function setMode(m){
+ mode=m;Object.keys(holds).forEach(stopHold);
+ document.getElementById('mStrike').setAttribute('aria-pressed',m==='strike');
+ document.getElementById('mHold').setAttribute('aria-pressed',m==='hold');
+}
+document.getElementById('mStrike').onclick=function(){setMode('strike')};
+document.getElementById('mHold').onclick=function(){setMode('hold')};
+var tm=null,tGo=document.getElementById('tGo'),tSt=document.getElementById('tStatus');
+function fmt(s){s=Math.max(0,Math.ceil(s));var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r}
+function tStop(msg){
+ if(!tm)return;clearInterval(tm.id);tm=null;
+ tGo.textContent='Start timer';tGo.setAttribute('aria-pressed','false');tSt.textContent=msg||'Timer stopped.';
+}
+function tTick(){
+ var n=Date.now();
+ if(tm.end&&n>=tm.end){tStop('Session finished.');return}
+ if(n>=tm.next){strike(+document.getElementById('tSound').value);tm.next=n+(+document.getElementById('tGap').value)*1000}
+ var s='Next sound in '+fmt((tm.next-n)/1000)+' s';
+ if(tm.end)s+='  |  Time left '+fmt((tm.end-n)/1000);
+ tSt.textContent=s;
+}
+function tStart(){
+ var n=Date.now(),dur=(+document.getElementById('tDur').value)*60000;
+ init();ctx.resume();
+ tm={next:n,end:dur?n+dur:0};
+ tGo.textContent='Stop timer';tGo.setAttribute('aria-pressed','true');
+ tTick();tm.id=setInterval(tTick,250);
+}
+tGo.onclick=function(){if(tm)tStop();else tStart()};
+document.getElementById('stop').onclick=function(){tStop();stopAll()};
+document.getElementById('vol').addEventListener('input',function(){if(master)master.gain.setTargetAtTime(vol(),ctx.currentTime,.05)});
+})();
+</script>
+<script>
+(function(){
+var ids=['about-us','contact','privacy-policy'];
+function route(){var h=location.hash.replace('#','');if(ids.indexOf(h)<0)h='';
+ document.getElementById('home').hidden=!!h;
+ ids.forEach(function(i){document.getElementById(i).hidden=(i!==h)});
+ window.scrollTo(0,0);}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
